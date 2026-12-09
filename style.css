@@ -1,0 +1,242 @@
+/* Lorenzo Pardini: single centred column, dark + amber, practical read.
+   Visual direction from the brief (sanoj.dev structure, no sine-wave effect). */
+
+:root {
+  --bg: #141414;
+  --text: #ECEAE4;
+  --muted: #8C8A84;
+  --amber: #E5A93A;
+  --blue: #7AB7FF;
+  --rule: #2A2A2A;
+  --card: #1B1B1B;
+  --font: 'Nunito', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+}
+
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  font-family: var(--font);
+  font-size: 16px;
+  line-height: 1.65;
+  -webkit-font-smoothing: antialiased;
+}
+
+h1, h2, h3 { margin: 0; font-weight: 700; line-height: 1.2; }
+p { margin: 0 0 0.75rem; }
+strong { font-weight: 700; color: var(--text); }
+
+a {
+  color: var(--amber);
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 3px;
+  transition: color 0.2s ease;
+}
+a:hover { color: var(--blue); }
+a:focus-visible,
+button:focus-visible { outline: 2px solid var(--blue); outline-offset: 3px; border-radius: 4px; }
+
+.muted { color: var(--muted); }
+
+/* Single centred column, ~740px */
+.wrap {
+  max-width: 740px;
+  margin: 0 auto;
+  padding: 0 1.25rem;
+}
+
+/* ---------- Sticky header ---------- */
+.topbar {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  background: rgba(20, 20, 20, 0.92);
+  backdrop-filter: blur(8px);
+  border-bottom: 1px solid var(--rule);
+}
+.topbar .wrap {
+  height: 60px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+}
+.brand { font-weight: 700; color: var(--text); text-decoration: none; white-space: nowrap; }
+.brand:hover { color: var(--text); }
+.nav { display: flex; gap: 1.25rem; font-size: 0.92rem; }
+.nav a {
+  color: var(--text);
+  text-decoration: none;
+  transition: color 0.2s ease;
+}
+.nav a:hover { color: var(--blue); text-decoration: underline; text-underline-offset: 3px; }
+
+/* ---------- Hero ---------- */
+.hero { padding-top: 3.5rem; padding-bottom: 2.5rem; }
+.photo {
+  display: block;
+  width: 100%;
+  aspect-ratio: 3 / 2;
+  object-fit: cover;
+  object-position: center 30%;
+  border-radius: 16px;
+  border: 1px solid var(--rule);
+  box-shadow: 0 28px 50px -30px rgba(0, 0, 0, 0.75);
+  margin: 0 0 2rem;
+}
+.eyebrow {
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--muted);
+  margin-bottom: 0.9rem;
+}
+.hero h1 {
+  font-size: clamp(2rem, 5vw, 2.75rem);
+  line-height: 1.12;
+  letter-spacing: -0.01em;
+  margin-bottom: 1rem;
+}
+.subline { color: var(--text); font-size: 1.02rem; margin-bottom: 0.9rem; }
+.motto { color: var(--muted); margin-bottom: 1.5rem; }
+.links { display: flex; flex-wrap: wrap; gap: 0.5rem 1.25rem; font-size: 0.95rem; }
+
+.status {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-size: 0.88rem;
+  color: var(--muted);
+  margin-bottom: 1.25rem;
+}
+.dot {
+  position: relative;
+  width: 9px;
+  height: 9px;
+  border-radius: 50%;
+  background: var(--amber);
+}
+.dot::after {
+  content: "";
+  position: absolute;
+  inset: -5px;
+  border-radius: 50%;
+  border: 2px solid var(--amber);
+  opacity: 0;
+  animation: pulse 2.2s ease-out infinite;
+}
+@keyframes pulse {
+  0%   { transform: scale(0.5); opacity: 0.8; }
+  100% { transform: scale(1.6); opacity: 0; }
+}
+
+/* ---------- Sections ---------- */
+.section {
+  border-top: 1px solid var(--rule);
+  padding-top: 2.75rem;
+  padding-bottom: 2.75rem;
+}
+.label {
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--muted);
+  margin-bottom: 1.5rem;
+}
+.prose p { font-size: 1.02rem; color: var(--text); }
+.prose p.muted { color: var(--muted); }
+
+/* Plain numbered rows, thin rules, no cards */
+.rows { list-style: none; margin: 0; padding: 0; }
+.row {
+  display: grid;
+  grid-template-columns: 2.6rem minmax(0, 1fr);
+  gap: 0.5rem 0.75rem;
+  padding: 1.4rem 0;
+  border-top: 1px solid var(--rule);
+}
+.rows > .row:first-child { border-top: 0; padding-top: 0.2rem; }
+.num { color: var(--muted); font-variant-numeric: tabular-nums; font-size: 0.95rem; padding-top: 0.2rem; }
+.row h3 { font-size: 1.18rem; margin-bottom: 0.5rem; }
+.row h3 a { color: var(--amber); }
+.row p { font-size: 0.97rem; color: var(--muted); }
+.row p strong { color: var(--text); }
+.row .note { font-size: 0.9rem; margin-top: 0.4rem; }
+.meta { display: flex; flex-wrap: wrap; align-items: center; gap: 0.5rem; margin-top: 0.8rem; }
+.chip {
+  display: inline-block;
+  font-size: 0.78rem;
+  color: var(--muted);
+  border: 1px solid var(--rule);
+  border-radius: 999px;
+  padding: 0.15rem 0.6rem;
+}
+.date { font-size: 0.85rem; color: var(--muted); margin-left: 0.25rem; }
+
+/* What I do, About: simple lists */
+.plain { list-style: none; margin: 0; padding: 0; }
+.plain > li {
+  padding: 0.95rem 0;
+  border-top: 1px solid var(--rule);
+}
+.plain > li:first-child { border-top: 0; padding-top: 0.2rem; }
+.plain > li p { margin: 0; }
+.plain > li p + p { margin-top: 0.3rem; }
+.plain .muted { color: var(--muted); }
+
+/* Contact */
+.contact-actions { display: flex; flex-wrap: wrap; gap: 0.75rem 1rem; align-items: center; margin-top: 1.25rem; }
+
+/* Footer */
+.footer {
+  border-top: 1px solid var(--rule);
+  padding: 1.5rem 0 3rem;
+  font-size: 0.9rem;
+  color: var(--muted);
+}
+.footer .wrap { display: flex; justify-content: space-between; gap: 1rem; flex-wrap: wrap; }
+.footer a { color: var(--muted); }
+.footer a:hover { color: var(--blue); }
+
+/* ---------- Motion: fade + rise once on scroll ---------- */
+.js .reveal {
+  opacity: 0;
+  transform: translateY(22px);
+  transition: opacity 0.7s ease-out, transform 0.7s ease-out;
+}
+.js .reveal.in { opacity: 1; transform: none; }
+.js .hero .reveal { transition-delay: 0s; }
+
+/* ---------- Mobile ---------- */
+@media (max-width: 600px) {
+  .topbar .wrap {
+    height: auto;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0.35rem;
+    padding-top: 0.75rem;
+    padding-bottom: 0.6rem;
+  }
+  .nav { gap: 1rem; font-size: 0.88rem; }
+  html { scroll-padding-top: 118px; }
+  .hero { padding-top: 2.25rem; }
+  .row { grid-template-columns: 1fr; gap: 0.2rem; }
+  .num { padding-top: 0; }
+  .section { padding-top: 2.25rem; padding-bottom: 2.25rem; }
+}
+
+/* ---------- Reduced motion: no animation, no smooth scroll ---------- */
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, *::before, *::after {
+    animation: none !important;
+    transition: none !important;
+  }
+  .js .reveal { opacity: 1; transform: none; }
+}
