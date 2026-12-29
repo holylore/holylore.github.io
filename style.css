@@ -240,3 +240,36 @@ button:focus-visible { outline: 2px solid var(--blue); outline-offset: 3px; bord
   }
   .js .reveal { opacity: 1; transform: none; }
 }
+
+
+/* ---------- Blog ---------- */
+.blog-list { list-style: none; margin: 0; padding: 0; }
+.blog-list > li { padding: 1.25rem 0; border-top: 1px solid var(--rule); }
+.blog-list > li:first-child { border-top: 0; padding-top: 0.2rem; }
+.blog-list h3 { font-size: 1.18rem; margin-bottom: 0.25rem; }
+.blog-list h3 a { color: var(--amber); }
+.blog-list .meta { display: flex; flex-wrap: wrap; align-items: center; gap: 0.5rem; margin-top: 0.3rem; font-size: 0.85rem; color: var(--muted); }
+.blog-list p { font-size: 0.97rem; color: var(--muted); margin-top: 0.4rem; }
+.blog-empty { color: var(--muted); font-size: 1.02rem; margin-top: 1rem; }
+
+/* Blog index page */
+.blog-header { margin-bottom: 1.5rem; }
+.blog-header h1 { font-size: clamp(2rem, 5vw, 2.75rem); margin-bottom: 0.5rem; line-height: 1.12; }
+
+/* Post page */
+.post { max-width: 740px; margin: 0 auto; padding: 0 1.25rem 3rem; }
+.post-header { margin-bottom: 2rem; padding-bottom: 1rem; border-bottom: 1px solid var(--rule); }
+.post-category { font-size: 0.78rem; font-weight: 700; letter-spacing: 0.14em; text-transform: uppercase; color: var(--muted); margin-bottom: 0.5rem; }
+.post-date { font-size: 0.85rem; color: var(--muted); margin-left: 0.5rem; }
+.post h1 { font-size: clamp(2rem, 5vw, 2.75rem); margin-bottom: 1rem; line-height: 1.12; }
+.post-meta { font-size: 0.88rem; color: var(--muted); margin-bottom: 1.5rem; display: flex; flex-wrap: wrap; gap: 0.5rem; align-items: center; }
+.post-body p { font-size: 1.02rem; color: var(--text); margin: 0 0 1rem; }
+.post-body h2 { font-size: 1.4rem; margin-top: 1.75rem; margin-bottom: 0.75rem; }
+.post-body h3 { font-size: 1.18rem; margin-top: 1.5rem; margin-bottom: 0.5rem; }
+.post-body a { color: var(--amber); text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 3px; }
+.post-body strong { color: var(--text); }
+.post-back { margin: 2rem 0 1rem; font-size: 0.88rem; color: var(--muted); }
+.post-back a { color: var(--amber); text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 3px; }
+.post-nav { display: flex; justify-content: space-between; font-size: 0.88rem; color: var(--muted); margin-top: 2rem; padding-top: 1rem; border-top: 1px solid var(--rule); }
+.post-nav a { color: var(--amber); text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 3px; }
+

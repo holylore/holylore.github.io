@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Blog — Lorenzo Pardini</title>
+  <meta name="description" content="Thoughts on chess, Mandarin, automation and building things.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../style.css">
+  <script>document.documentElement.classList.add('js');</script>
+</head>
+<body>
+<header class="topbar">
+  <div class="wrap">
+    <a class="brand" href="../index.html#top">Lorenzo Pardini</a>
+    <nav class="nav" aria-label="Sections">
+      <a href="../index.html#about">About</a>
+      <a href="../index.html#work">Selected Work</a>
+      <a href="#blog">Blog</a>
+      <a href="../index.html#contact">Contact</a>
+    </nav>
+  </div>
+</header>
+<main id="top">
+  <section class="section wrap" id="blog">
+    <h1 class="label reveal">Blog</h1>
+    <ul class="plain blog-list reveal" id="blog-list">
+      <li>
+        <h3><a href="thoughts/lp/boredom.html">Boredom</a></h3>
+        <div class="meta"><span class="chip">Thoughts · lp</span><span class="date">2026-12-29</span></div>
+        <p>In the age of AI, being bored is "impossible".</p>
+      </li>
+    </ul>
+  </section>
+</main>
+<footer class="footer">
+  <div class="wrap">
+    <span>© Lorenzo Pardini</span>
+    <a href="../index.html#top">Back to top</a>
+  </div>
+</footer>
+<script>
+  (function () {
+    var items = document.querySelectorAll('.reveal');
+    if ('IntersectionObserver' in window) {
+      var io = new IntersectionObserver(function (entries) {
+        entries.forEach(function (e) {
+          if (e.isIntersecting) {
+            e.target.classList.add('in');
+            io.unobserve(e.target);
+          }
+        });
+      }, { threshold: 0.12 });
+      items.forEach(function (el) { io.observe(el); });
+    } else {
+      items.forEach(function (el) { el.classList.add('in'); });
+    }
+  })();
+</script>
+</body>
+</html>
