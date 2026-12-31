@@ -1,9 +1,8 @@
 ---
-title: Boredom
+title: Get Bored
 date: 2026-12-29
 category: Thoughts
-subcategory: lp
-description: In the age of AI, being bored is "impossible".
+description: Being bored is expensive. Success is personal, and the real luxury is time to be bored. Stop scrolling. Get bored.
 draft: false
 ---
 
@@ -40,5 +39,7 @@ That's when "being **bored**" comes into play. Having some time for ourselves le
 I do not have a solution to this, and I don't want to put the blame on a tool or machine.
 
 AI, music, streaming platforms, social media, all of them are great, but maybe we should learn to prioritize ourselves and our families first, rather than an empty list of achievements.
+
+Stop scrolling. Get bored.
 
 Lorenzo

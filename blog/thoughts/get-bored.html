@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Get Bored — Lorenzo Pardini</title>
+  <meta name="description" content="Being bored is expensive. Success is personal, and the real luxury is time to be bored. Stop scrolling. Get bored.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../../style.css">
+  <script>document.documentElement.classList.add('js');</script>
+</head>
+<body>
+<header class="topbar">
+  <div class="wrap">
+    <a class="brand" href="../../index.html#top">Lorenzo Pardini</a>
+    <nav class="nav" aria-label="Sections">
+      <a href="../../index.html#about">About</a>
+      <a href="../../index.html#work">Selected Work</a>
+      <a href="../index.html">Blog</a>
+      <a href="../../index.html#contact">Contact</a>
+    </nav>
+  </div>
+</header>
+<main id="top">
+  <article class="post">
+    <header class="post-header">
+      <p class="post-category">Thoughts</p>
+      <h1>Get Bored</h1>
+      <div class="post-meta">
+        <span class="date">2026-12-29</span>
+      </div>
+    </header>
+    <div class="post-body">
+      <p>In the age of AI, <strong>being bored</strong> is "impossible".</p>
+      <p>Everything goes so fast. But more than that, there are so many opportunities and things one can do that there is no physical time left to get bored.</p>
+      <p>But why should this matter?</p>
+      <p><strong>Boredom</strong> has always been a crucial driver in human history. It is not a coincidence that many of the most brilliant ideas in our history came during moments of boredom rather than "canonical work".</p>
+      <p>Think about the legendary story of Einstein getting the idea of relativity while working at the patent office in Bern, Switzerland. Not the most exciting moment of his life, I suppose.</p>
+      <p>Why is it so important to talk about this right now?</p>
+      <p>Because the more technology grows and matures, the less time we truly have to bore ourselves. I consider this very dangerous, since it makes us feel more like machines than humans, right?</p>
+      <p>Seneca wrote about this 2,000 years ago. In <em>De brevitate vitae</em>, in the gallery of the <em>occupati</em> — the busy people — he shows how people think they have very limited time in their lives, but the harsh truth is that we waste most of it.</p>
+      <p>Seneca points out that the remedy for "being busy" is <em>otium</em>: taking time for ourselves, to grow and nurture ourselves, without any outside distractions.</p>
+      <p><em>Otium</em> is a limbo. It is not work, and it is not a pause from work, because a pause still serves work: you rest so you can produce again. <em>Otium</em> serves nothing. It is the highest form of work precisely because it has no purpose outside itself. Like friendship for the Greeks: I am your friend not because you are useful to me, but because sharing my time with you is already the point.</p>
+      <p>That's the challenge in an age in which productivity at all times is the goal. Earning while you sleep and the more you earn, the more you want to earn.</p>
+      <p>Finding the right equilibrium between being busy and <em>otium</em> is extremely difficult.</p>
+      <p>You would like to get a degree, but also work, follow your passions, have some hobbies, travel, and who knows what else.</p>
+      <p>Everything looks so attractive to you, right? Well, to me too. That's the story of my life, always undecided.</p>
+      <p>That's when "being <strong>bored</strong>" comes into play. Having some time for ourselves lets us understand what we truly want from our life, our next step, find that idea that we needed, unlock new possibilities, and recharge.</p>
+      <p>I do not have a solution to this, and I don't want to put the blame on a tool or machine.</p>
+      <p>AI, music, streaming platforms, social media, all of them are great, but maybe we should learn to prioritize ourselves and our families first, rather than an empty list of achievements.</p>
+      <p>Stop scrolling. Get bored.</p>
+      <p>Lorenzo</p>
+    </div>
+    <p class="post-back"><a href="../index.html">Back to all posts</a></p>
+    <nav class="post-nav" aria-label="Post navigation">
+      <span></span>
+      <a class="next" href="../tech-stuff/my-agent-writes-like-me.html">Next: My agent writes like me. Is it still me? →</a>
+    </nav>
+  </article>
+</main>
+<footer class="footer">
+  <div class="wrap">
+    <span>© Lorenzo Pardini</span>
+    <a href="../../index.html#top">Back to top</a>
+  </div>
+</footer>
+<script>
+  (function () {
+    var items = document.querySelectorAll('.reveal');
+    if ('IntersectionObserver' in window) {
+      var io = new IntersectionObserver(function (entries) {
+        entries.forEach(function (e) {
+          if (e.isIntersecting) {
+            e.target.classList.add('in');
+            io.unobserve(e.target);
+          }
+        });
+      }, { threshold: 0.12 });
+      items.forEach(function (el) { io.observe(el); });
+    } else {
+      items.forEach(function (el) { el.classList.add('in'); });
+    }
+  })();
+</script>
+</body>
+</html>
